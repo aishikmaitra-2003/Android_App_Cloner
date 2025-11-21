@@ -1,0 +1,7 @@
+androguard>=3.4.0
+beautifulsoup4>=4.9.0
+lxml>=4.6.0
+ollama>=0.1.0
+python-dotenv>=0.19.0
+tqdm>=4.60.0
+playwright>=1.40.0  # Still useful for web views if needed

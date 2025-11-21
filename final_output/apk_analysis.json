@@ -1,0 +1,16 @@
+{
+  "package_name": "com.example.first_project",
+  "main_activity": "com.example.first_project.MainActivity",
+  "activities": [
+    "com.google.android.gms.common.api.GoogleApiActivity",
+    "com.example.first_project.MainActivity"
+  ],
+  "permissions": [
+    "android.permission.INTERNET",
+    "android.permission.ACCESS_COARSE_LOCATION",
+    "com.example.first_project.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+    "android.permission.ACCESS_FINE_LOCATION"
+  ],
+  "version_name": "1.0.0",
+  "version_code": "1"
+}

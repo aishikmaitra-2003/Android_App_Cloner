@@ -1,0 +1,17 @@
+{
+  "package_name": "com.example.first_project",
+  "main_activity": "com.example.first_project.MainActivity",
+  "activities": [
+    "com.example.first_project.MainActivity",
+    "com.google.android.gms.common.api.GoogleApiActivity"
+  ],
+  "permissions": [
+    "android.permission.ACCESS_COARSE_LOCATION",
+    "android.permission.INTERNET",
+    "android.permission.ACCESS_FINE_LOCATION",
+    "com.example.first_project.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+  ],
+  "version_name": "1.0.0",
+  "version_code": "1",
+  "app_type": "flutter"
+}
